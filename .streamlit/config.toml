@@ -1,0 +1,14 @@
+[theme]
+# Unique, flat (non-gradient) palette — "Deep Teal & Sand"
+primaryColor = "#0E7C7B"
+backgroundColor = "#F6F5EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2A2A"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
